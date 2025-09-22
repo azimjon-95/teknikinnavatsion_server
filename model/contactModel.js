@@ -35,6 +35,9 @@ const ContactSchema = new Schema(
     telegramLink: {
       type: String, // Masalan: https://t.me/yourcompany
     },
+    telegramLink2: {
+      type: String, // Masalan: https://t.me/yourcompany
+    },
     whatsappLink: {
       type: String, // Masalan: https://wa.me/998901234567
     },
